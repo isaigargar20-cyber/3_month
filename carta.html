@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feliz aniversario amoor ❤️❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --lila:#a855f7;
+    --rosa:#f472b6;
+    --morado:#7e22ce;
+    --oscuro:#4c1d95;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    overflow-x:hidden;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top,#f5d0fe,#ddd6fe,#c4b5fd);
+
+    font-family:'Dancing Script', cursive;
+
+    position:relative;
+}
+
+/* ===== FONDO ANIMADO ===== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.7), transparent 20%),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,.4), transparent 20%),
+    radial-gradient(circle at 50% 80%, rgba(255,255,255,.3), transparent 20%);
+
+    animation:fondo 10s infinite alternate ease-in-out;
+
+    z-index:-1;
+}
+
+@keyframes fondo{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.1);
+    }
+}
+
+/* ===== PANTALLA DE TRANSICION ===== */
+
+.transition-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle,#e9d5ff,#9333ea);
+
+    z-index:5000;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    color:white;
+
+    animation:entrada 2.2s forwards;
+}
+
+.transition-screen h1{
+
+    font-size:4rem;
+
+    animation:zoomText 1.5s infinite alternate;
+}
+
+.transition-screen p{
+
+    margin-top:15px;
+
+    font-size:1.5rem;
+}
+
+@keyframes entrada{
+
+    0%{
+        opacity:1;
+        transform:scale(1);
+    }
+
+    70%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        transform:scale(1.3);
+        visibility:hidden;
+    }
+}
+
+@keyframes zoomText{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.08);
+    }
+}
+
+/* ===== INTRO ===== */
+
+#intro{
+
+    position:fixed;
+    inset:0;
+
+    background:
+    linear-gradient(135deg,#c084fc,#7e22ce);
+
+    z-index:3000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    text-align:center;
+
+    color:white;
+}
+
+#intro h1{
+
+    font-size:3.7rem;
+
+    animation:brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+
+    from{
+        text-shadow:0 0 10px white;
+    }
+
+    to{
+        text-shadow:0 0 35px white;
+    }
+}
+
+#intro p{
+
+    margin-top:20px;
+
+    font-size:1.6rem;
+}
+
+#intro button{
+
+    margin-top:35px;
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:60px;
+
+    background:white;
+
+    color:#7e22ce;
+
+    font-size:1.2rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+}
+
+#intro button:hover{
+
+    transform:scale(1.1);
+}
+
+/* ===== CARD ===== */
+
+.card{
+
+    position:relative;
+
+    width:92%;
+    max-width:560px;
+
+    padding:35px;
+
+    border-radius:45px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.25);
+
+    text-align:center;
+
+    opacity:0;
+
+    transform:scale(.7);
+
+    transition:1.2s;
+
+    z-index:10;
+
+    margin:30px 0;
+}
+
+.card.show{
+
+    opacity:1;
+    transform:scale(1);
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+    inset:-3px;
+
+    border-radius:45px;
+
+    background:
+    linear-gradient(
+    45deg,
+    #ffffff,
+    #f0abfc,
+    #c084fc,
+    #ffffff);
+
+    background-size:300%;
+
+    z-index:-1;
+
+    animation:borderGlow 6s linear infinite;
+}
+
+@keyframes borderGlow{
+
+    from{
+        background-position:0%;
+    }
+
+    to{
+        background-position:300%;
+    }
+}
+
+/* ===== TITULO ===== */
+
+.titulo{
+
+    font-size:3.5rem;
+
+    color:var(--oscuro);
+
+    text-shadow:0 0 20px rgba(255,255,255,.8);
+
+    margin-bottom:10px;
+}
+
+/* ===== PASTEL ===== */
+
+.cake{
+
+    position:relative;
+
+    width:260px;
+    height:260px;
+
+    margin:20px auto 35px;
+
+    animation:floatCake 3s ease-in-out infinite;
+}
+
+@keyframes floatCake{
+
+    0%,100%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+.plate{
+
+    position:absolute;
+
+    width:280px;
+    height:25px;
+
+    background:white;
+
+    border-radius:50%;
+
+    bottom:0;
+    left:-10px;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,.2);
+}
+
+.layer{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-radius:50%/20%;
+
+    box-shadow:
+    inset 0 -8px rgba(0,0,0,.08),
+    0 5px 15px rgba(0,0,0,.15);
+}
+
+.layer1{
+
+    width:250px;
+    height:85px;
+
+    bottom:15px;
+
+    background:
+    linear-gradient(to bottom,#d946ef,#9333ea);
+}
+
+.layer2{
+
+    width:200px;
+    height:75px;
+
+    bottom:75px;
+
+    background:
+    linear-gradient(to bottom,#f9a8d4,#e879f9);
+}
+
+.layer3{
+
+    width:150px;
+    height:65px;
+
+    bottom:130px;
+
+    background:
+    linear-gradient(to bottom,#ffffff,#f3e8ff);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.xvi{
+
+    font-size:2.5rem;
+
+    color:#7e22ce;
+
+    font-family:'Playfair Display', serif;
+}
+
+.drip{
+
+    position:absolute;
+
+    width:25px;
+    height:35px;
+
+    background:white;
+
+    border-radius:0 0 20px 20px;
+}
+
+.dot{
+
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    background:white;
+
+    border-radius:50%;
+}
+
+.candle{
+
+    position:absolute;
+
+    width:14px;
+    height:55px;
+
+    background:
+    repeating-linear-gradient(
+    45deg,
+    white,
+    white 5px,
+    #c084fc 5px,
+    #c084fc 10px
+    );
+
+    border-radius:10px;
+
+    top:20px;
+}
+
+.c1{ left:80px; }
+.c2{ left:123px; }
+.c3{ left:166px; }
+
+.flame{
+
+    position:absolute;
+
+    width:18px;
+    height:30px;
+
+    background:orange;
+
+    border-radius:50% 50% 20% 20%;
+
+    top:-28px;
+    left:-2px;
+
+    box-shadow:
+    0 0 20px orange,
+    0 0 50px gold;
+
+    animation:fuego .1s infinite alternate;
+}
+
+@keyframes fuego{
+
+    to{
+        transform:scale(1.1);
+    }
+}
+
+/* ===== SNOOPY ===== */
+
+.snoopy-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:20px 0;
+}
+
+.snoopy-img{
+
+    width:100%;
+    max-width:430px;
+
+    border-radius:35px;
+
+    border:4px solid rgba(255,255,255,.5);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.35);
+
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+
+    0%,100%{
+        transform:translateY(0px) scale(1);
+    }
+
+    50%{
+        transform:translateY(-10px) scale(1.02);
+    }
+}
+
+/* ===== MENSAJE ===== */
+
+#mensaje{
+
+    font-size:2.2rem;
+
+    color:var(--oscuro);
+
+    min-height:70px;
+}
+
+.texto{
+
+    margin-top:20px;
+
+    font-size:1.5rem;
+
+    color:#5b21b6;
+
+    line-height:1.6;
+}
+
+/* ===== BOTONES ===== */
+
+.botones{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-top:25px;
+
+    flex-wrap:wrap;
+}
+
+.btn,
+.btn-link{
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(45deg,#c084fc,#9333ea);
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.2);
+}
+
+.btn:hover,
+.btn-link:hover{
+
+    transform:scale(1.08);
+}
+
+/* ===== CARTA ===== */
+
+.carta{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.45);
+
+    color:#4c1d95;
+
+    font-size:1.35rem;
+
+    line-height:1.7;
+
+    animation:fade .5s;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===== CORAZONES ===== */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-20px;
+
+    font-size:25px;
+
+    animation:subir 5s linear forwards;
+
+    z-index:1;
+}
+
+@keyframes subir{
+
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+/* ===== CONFETI ===== */
+
+.confetti{
+
+    position:fixed;
+
+    width:10px;
+    height:10px;
+
+    z-index:999;
+
+    animation:caer linear forwards;
+}
+
+@keyframes caer{
+
+    to{
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+
+        opacity:0;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TRANSICION -->
+
+<div class="transition-screen">
+
+    <h1>3 meses amooor</h1>
+
+    <p>Para mi futura esposa</p>
+
+</div>
+
+<!-- INTRO -->
+
+<div id="intro">
+
+    <h1>✨ Tengo una sorpresa para ti ✨</h1>
+
+    <p>Toca para abrir ❤️❤️</p>
+
+    <button onclick="abrirSorpresa()">
+
+        Abrir regalo 🎁
+
+    </button>
+
+</div>
+
+<!-- AUDIOS -->
+
+<audio id="music" loop>
+
+    <source src="/For_she/3.Carta_3_meses/recursos/sound.mp3" type="audio/mpeg">
+
+</audio>
+
+<audio id="openSound">
+
+    <source src="/For_she/3.Carta_3_meses/recursos/abrir_regalo.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- CARD -->
+
+<div class="card" id="card">
+
+    <div class="titulo">
+
+        Felices 3 meses mi amoor
+
+    </div>
+
+    <!-- PASTEL -->
+
+    <div class="cake">
+
+        <div class="plate"></div>
+
+        <div class="candle c1">
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle c2">
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle c3">
+            <div class="flame"></div>
+        </div>
+
+        <div class="layer layer1"></div>
+
+        <div class="layer layer2"></div>
+
+        <div class="layer layer3">
+
+            <div class="xvi">
+
+                TE AMO
+
+            </div>
+
+        </div>
+
+        <div class="drip" style="left:25px; bottom:55px;"></div>
+        <div class="drip" style="left:75px; bottom:65px;"></div>
+        <div class="drip" style="right:25px; bottom:55px;"></div>
+        <div class="drip" style="right:75px; bottom:65px;"></div>
+
+        <div class="dot" style="left:30px; bottom:20px;"></div>
+        <div class="dot" style="left:80px; bottom:15px;"></div>
+        <div class="dot" style="right:30px; bottom:20px;"></div>
+        <div class="dot" style="right:80px; bottom:15px;"></div>
+
+    </div>
+
+    <!-- SNOOPY -->
+
+    <div class="snoopy-container">
+
+        <img src="/For_she/3.Carta_3_meses/recursos/snoopy.gif" class="snoopy-img">
+
+    </div>
+
+    <!-- MENSAJE -->
+
+    <h2 id="mensaje"></h2>
+
+    <div class="texto">
+
+        Te amo demasiadoo mi esposaaa
+
+    </div>
+
+    <!-- BOTONES -->
+
+    <div class="botones">
+
+        <button class="btn" onclick="mostrarCarta()">
+
+            Abrir carta 💌
+
+        </button>
+
+        <a href="index.html" class="btn-link">
+
+            Regresar ✨
+
+        </a>
+
+    </div>
+
+    <!-- CARTA -->
+
+    <div class="carta" id="carta">
+
+        Feliz aniversario ❤️❤️❤️
+        <br><br>
+
+        Ya 3 meses amooor q locooo
+        <br><br>
+
+        Te amo te amo te amo te amo te amo te amo te amo te amo te amo te amo te amo te amo te amo ahdsjda te amooo demasiadoo mi esposa, hay tanto q deseo decirte y sigo sin encontrar las palabras
+        <br><br>
+
+        <b>
+
+        TE AMO MUCHOOO ESPOSAA MIAAA ❤️❤️❤️
+
+        </b>
+        <br>
+        <b>--atte: Your husband--</b>
+    </div>
+
+</div>
+
+<script>
+
+function abrirSorpresa(){
+
+    document.getElementById("openSound")
+    .play();
+
+    document.getElementById("intro")
+    .style.display="none";
+
+    setTimeout(()=>{
+
+        document.querySelector(".transition-screen")
+        .style.display="none";
+
+        document.getElementById("card")
+        .classList.add("show");
+
+    },1800);
+
+    document.getElementById("music")
+    .play();
+
+    escribirTexto();
+
+    lanzarConfeti();
+}
+
+const texto =
+"🎉 ¡Felices XVI años! 🎂";
+
+let i = 0;
+
+function escribirTexto(){
+
+    const mensaje =
+    document.getElementById("mensaje");
+
+    function escribir(){
+
+        if(i < texto.length){
+
+            mensaje.innerHTML +=
+            texto.charAt(i);
+
+            i++;
+
+            setTimeout(escribir,80);
+        }
+    }
+
+    escribir();
+}
+
+function mostrarCarta(){
+
+    const carta =
+    document.getElementById("carta");
+
+    if(carta.style.display=="block"){
+
+        carta.style.display="none";
+
+    }else{
+
+        carta.style.display="block";
+    }
+}
+
+function crearCorazon(){
+
+    const heart =
+    document.createElement("div");
+
+    heart.className="heart";
+
+    const emojis = [
+    "💜","✨","🎂","💖","🫶"
+    ];
+
+    heart.innerHTML =
+    emojis[Math.floor(Math.random()*emojis.length)];
+
+    heart.style.left =
+    Math.random()*window.innerWidth+"px";
+
+    heart.style.fontSize =
+    Math.random()*20+20+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },5000);
+}
+
+setInterval(crearCorazon,300);
+
+function lanzarConfeti(){
+
+    const colores = [
+    "#c084fc",
+    "#ffffff",
+    "#f9a8d4",
+    "#9333ea",
+    "#f472b6"
+    ];
+
+    for(let i=0;i<250;i++){
+
+        const confetti =
+        document.createElement("div");
+
+        confetti.className="confetti";
+
+        confetti.style.left =
+        Math.random()*window.innerWidth+"px";
+
+        confetti.style.top="-10px";
+
+        confetti.style.background =
+        colores[Math.floor(Math.random()*colores.length)];
+
+        confetti.style.width =
+        Math.random()*12+5+"px";
+
+        confetti.style.height =
+        Math.random()*12+5+"px";
+
+        confetti.style.borderRadius =
+        Math.random()>0.5?"50%":"2px";
+
+        confetti.style.animationDuration =
+        Math.random()*3+2+"s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+            confetti.remove();
+        },5000);
+    }
+}
+
+setInterval(lanzarConfeti,6000);
+
+</script>
+
+</body>
+</html>

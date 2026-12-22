@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz aniversario mi amoor 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --lila-claro:#f3e5f5;
+    --lila-medio:#ce93d8;
+    --lila-fuerte:#8e24aa;
+    --texto:#4a148c;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Dancing Script',cursive;
+    background:linear-gradient(180deg,#f8e9ff,#e2b7ff);
+    position:relative;
+    transition:1s;
+}
+
+/* FONDO */
+
+.background{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.particle{
+    position:absolute;
+    color:white;
+    font-size:25px;
+    opacity:.6;
+    animation:subir linear infinite;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:.7;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* CLAVE */
+
+#box-clave{
+    text-align:center;
+}
+
+.box-content{
+    width:90%;
+    max-width:400px;
+    background:white;
+    padding:40px 30px;
+    border-radius:35px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    animation:entrada .8s ease;
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+h2{
+    font-size:3rem;
+    color:var(--lila-fuerte);
+    margin-bottom:20px;
+}
+
+#input-apodo{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:20px;
+    text-align:center;
+    font-size:1.3rem;
+    margin-bottom:20px;
+    background:var(--lila-claro);
+    color:var(--texto);
+}
+
+.button_1{
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:1.3rem;
+    background:var(--lila-fuerte);
+    color:white;
+    transition:.3s;
+}
+
+.button_1:hover{
+    transform:scale(1.05);
+}
+
+/* REGALO */
+
+#box-gift{
+    display:none;
+    text-align:center;
+    animation:aparecer 1s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.img-container{
+    position:relative;
+    animation:flotar 2s ease-in-out infinite;
+}
+
+@keyframes flotar{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+#gift-image{
+    width:260px;
+    cursor:pointer;
+    transition:all .5s ease;
+    filter:drop-shadow(0 10px 20px rgba(0,0,0,.2));
+}
+
+#gift-image:hover{
+    transform:scale(1.05);
+}
+
+/* SACUDIDA */
+
+.shake{
+    animation:sacudir .5s ease;
+}
+
+@keyframes sacudir{
+    0%{transform:rotate(0);}
+    25%{transform:rotate(-10deg);}
+    50%{transform:rotate(10deg);}
+    75%{transform:rotate(-10deg);}
+    100%{transform:rotate(0);}
+}
+
+/* TEXTO GUÍA */
+
+.guide-text{
+    margin-top:20px;
+    font-size:2.2rem;
+    color:var(--texto);
+    animation:brincar 1.5s infinite;
+}
+
+@keyframes brincar{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+}
+
+/* DESTELLO */
+
+.light{
+    position:relative;
+}
+
+.light::before{
+    content:"";
+    position:absolute;
+    inset:-20px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.8),transparent 70%);
+    z-index:-1;
+    animation:pulso 2s infinite;
+}
+
+@keyframes pulso{
+    0%,100%{
+        transform:scale(1);
+        opacity:.5;
+    }
+    50%{
+        transform:scale(1.2);
+        opacity:1;
+    }
+}
+
+/* TRANSICIÓN */
+
+.fade-out{
+    animation:desvanecerPagina 1s forwards;
+}
+
+@keyframes desvanecerPagina{
+    0%{
+        opacity:1;
+        transform:scale(1);
+        filter:blur(0px);
+    }
+    100%{
+        opacity:0;
+        transform:scale(1.1);
+        filter:blur(10px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- FONDO -->
+
+    <div class="background">
+        <div class="particle" style="left:10%; animation-duration:10s;">🩷</div>
+        <div class="particle" style="left:25%; animation-duration:12s;">✨</div>
+        <div class="particle" style="left:40%; animation-duration:9s;">💖</div>
+        <div class="particle" style="left:60%; animation-duration:11s;">✨</div>
+        <div class="particle" style="left:80%; animation-duration:14s;">🩷</div>
+    </div>
+
+    <!-- CLAVE -->
+
+    <div id="box-clave">
+        <div class="box-content">
+
+            <h2>Te amoooooo ✨</h2>
+
+            <input
+                type="text"
+                id="input-apodo"
+                placeholder="Tu apodo mi amor..."
+            >
+
+            <button class="button_1" onclick="verificarApodo()">
+                Abre tu regalo
+            </button>
+
+        </div>
+    </div>
+
+    <!-- REGALO -->
+
+    <div id="box-gift">
+
+        <div class="img-container">
+
+            <div class="light">
+
+                <img
+                    src="/For_she/3.Carta_3_meses/recursos/regalo.png"
+                    id="gift-image"
+                    alt="Regalo"
+                    onclick="animarApertura()"
+                >
+
+            </div>
+
+            <p class="guide-text">
+                ¡Toca el regalo! 🎀
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- AUDIO -->
+
+    <audio id="sound-gift" preload="auto">
+        <source src="/For_she/3.Carta_3_meses/recursos/sound.mp3" type="audio/mp3">
+    </audio>
+
+<script>
+
+/* VERIFICAR APODO */
+
+function verificarApodo(){
+
+    const pass = "rabanito";
+
+    const valor = document
+        .getElementById("input-apodo")
+        .value
+        .toLowerCase()
+        .trim();
+
+    if(valor === pass){
+
+        const clave = document.getElementById("box-clave");
+
+        clave.style.opacity = "0";
+
+        setTimeout(()=>{
+
+            clave.style.display = "none";
+
+            document.getElementById("box-gift")
+                .style.display = "block";
+
+        },500);
+
+    }else{
+
+        alert("Ese no es el apodo 😾");
+
+    }
+}
+
+/* ANIMACIÓN DE APERTURA */
+
+function animarApertura(){
+
+    const imagen = document.getElementById("gift-image");
+    const sonido = document.getElementById("sound-gift");
+
+    sonido.currentTime = 0;
+    sonido.play();
+
+    imagen.classList.add("shake");
+
+    setTimeout(()=>{
+
+        imagen.classList.remove("shake");
+
+        imagen.style.transform = "scale(0.7) rotate(-15deg)";
+        imagen.style.opacity = "0";
+
+        setTimeout(()=>{
+
+            imagen.src = "/For_she/3.Carta_3_meses/recursos/regalo_abierto.png";
+
+            imagen.style.transform = "scale(1.4) rotate(15deg)";
+
+            setTimeout(()=>{
+
+                imagen.style.opacity = "1";
+                imagen.style.transform = "scale(1.1) rotate(0deg)";
+
+            },50);
+
+            setTimeout(()=>{
+
+                document.body.classList.add("fade-out");
+
+                setTimeout(()=>{
+
+                    window.location.href = "carta.html";
+
+                },1000);
+
+            },1700);
+
+        },400);
+
+    },500);
+}
+
+</script>
+
+</body>
+</html>
